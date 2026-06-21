@@ -1,0 +1,1 @@
+In a world where cyber threats evolve every second, our Wi-Fi networks are one of the most vulnerable entry points. I built a system that actively monitors network traffic, detects anomalies, and responds to threats — automatically.
